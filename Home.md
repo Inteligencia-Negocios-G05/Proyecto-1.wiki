@@ -6,9 +6,9 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 
 | 👤 **Integrante**       | 🎯 **Rol(es)**                        | 📝 **Tareas realizadas**                                                                 | ⏱️ **Horas dedicadas** | 🤖 **Algoritmos implementados** |
 |--------------------------|--------------------------------------|------------------------------------------------------------------------------------------|------------------------|--------------------------------|
-| 🟦 [Nombre del integrante 1] | 🧭 Líder de proyecto / negocio       | ✅ Organizar reuniones <br> ✅ Definir cronograma <br> ✅ Subir la entrega del grupo       | ⏳ [Número de horas]   | ⚙️ [Algoritmo]                 |
-| 🟩 [Nombre del integrante 2] | 📊 Líder de datos                   | 🧹 Limpieza de datos <br> 🔗 Creación de pipelines <br> 💾 Garantizar datos en Git        | ⏳ [Número de horas]   | ⚙️ [Algoritmo]                 |
-| 🟨 [Nombre del integrante 3] | 📈 Líder de analítica               | 🤖 Modelado predictivo <br> 🧪 Evaluación de modelos <br> ✅ Verificación de estándares   | ⏳ [Número de horas]   | ⚙️ [Algoritmo]                 |
+| 🟦 Juan David Torres | 🧭 Líder de proyecto / negocio       | ✅ Organizar reuniones <br> ✅ Definir cronograma <br> ✅ Subir la entrega del grupo       | ⏳ [Número de horas]   | ⚙️ [Algoritmo]                 |
+| 🟩 Angie Gutiérrez | 📊 Líder de datos                   | 🧹 Limpieza de datos <br> 🔗 Creación de pipelines <br> 💾 Garantizar datos en Git        | ⏳ [Número de horas]   | ⚙️ [Algoritmo]                 |
+| 🟨 Kalia Gonzalez | 📈 Líder de analítica               | 🤖 Modelado predictivo <br> 🧪 Evaluación de modelos <br> ✅ Verificación de estándares   | ⏳ [Número de horas]   | ⚙️ [Algoritmo]                 |
 
 ---
 
