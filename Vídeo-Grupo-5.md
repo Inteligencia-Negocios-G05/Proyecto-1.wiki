@@ -1,0 +1,1 @@
+Acá se adjunta link del vídeo donde se explica nuestro proyecto, asimismo, los resultados obtenidos.
