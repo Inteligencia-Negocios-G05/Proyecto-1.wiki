@@ -1,0 +1,1 @@
+Aquí se encuentra el Excel excel, con una columna adicional que contiene la etiqueta asignada por el modelo que se seleccionó. 
