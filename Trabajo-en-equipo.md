@@ -45,9 +45,9 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 
 > 💭 **Justificación de la distribución:**
 El puntaje se asignó con base en la contribución individual, el cumplimiento de los plazos y la calidad de los entregables de cada miembro.
-Juan David creó el notebook, realizó el Entendimiento y preparación de los datos, intentó y finalizó el Bono.
-Angie creó y editó la wiki, realizó la Selección del modelo (Evaluación).
-Kalia creó las diapositivas para el vídeo, realizó la Exportación de Resultados.
+- Juan David creó el notebook, realizó el Entendimiento y preparación de los datos, intentó y finalizó el Bono.
+- Angie creó y editó la wiki, realizó la Selección del modelo (Evaluación).
+- Kalia creó las diapositivas para el vídeo, realizó la Exportación de Resultados.
 Todos los miembros contribuyeron con su modelo en el notebook, participaron en el vídeo y cumplieron con los plazos/reuniones.
 
 ---
