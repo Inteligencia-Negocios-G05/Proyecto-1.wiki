@@ -7,8 +7,8 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 | 👤 **Integrante**       | 🎯 **Rol(es)**                        | 📝 **Tareas realizadas**                                                                 | ⏱️ **Horas dedicadas** | 🤖 **Algoritmos implementados** |
 |--------------------------|--------------------------------------|------------------------------------------------------------------------------------------|------------------------|--------------------------------|
 | 🟦 Kalia Gonzalez | 🧭 Líder de negocio       | ✅ Organizar reuniones <br> ✅ Definir cronograma <br> ✅ Crear el Excel resultante ✅ Crear y editar el vídeo      | ⏳ 12 Horas   | ⚙️ Árboles de Decisión              |
-| 🟩 Juan David Torres | 📊 Líder del proyecto/ de datos                   | 🧹 Limpieza de datos <br> 🔗 Creación de pipelines <br> 💾 Garantizar datos en Git   <br> ✅ Subir la entrega del grupo          | ⏳ 16 Horas   | ⚙️ K-Vecinos                 |
-| 🟨 Angie Gutiérrez | 📈 Líder de analítica               | 🤖 Modelado predictivo <br> 🧪 Evaluación de modelos <br> ✅ Verificación de estándares   | ⏳ 14 Horas   | ⚙️ Support Vector Machine               |
+| 🟩 Juan David Torres | 📊 Líder del proyecto/ de datos                   | 🧹 Limpieza de datos <br> 🔗 Creación de pipelines <br> ✅ Subir la entrega del grupo          | ⏳ 16 Horas   | ⚙️ K-Vecinos                 |
+| 🟨 Angie Gutiérrez | 📈 Líder de analítica               | 🤖 Modelado predictivo <br> 🧪 Evaluación de modelos <br> ✅ Verificación de estándares 💾 Garantizar datos en Git     | ⏳ 14 Horas   | ⚙️ Support Vector Machine               |
 
 ---
 
