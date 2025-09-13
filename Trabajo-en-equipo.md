@@ -25,13 +25,13 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 ## Uso de ChatGPT y otras herramientas de IA 🤖
 
 - 📝 Redactar la documentación del proyecto y generar ideas para la presentación final.  
-- **Beneficio:** ⏳ Nos ayudó a optimizar el tiempo de redacción y a mejorar la claridad de los textos.
+> **Beneficio:** ⏳ Nos ayudó a optimizar el tiempo de redacción y a mejorar la claridad de los textos.
 
 - 👩‍💻 Investigar y entender el funcionamiento del modelo SVM (seleccionado).
-- **Beneficio:** 🤯 Nos ayudó a comprender qué hacía realmente el modelo y cómo afectaba el hiper parámetro C en su efectividad.
+> **Beneficio:** 🤯 Nos ayudó a comprender qué hacía realmente el modelo y cómo afectaba el hiper parámetro C en su efectividad.
 
 - 📈 Graficar elementos de apoyo visual.
-- **Beneficio:** ⏲️ Nos ayudó a ahorrarnos tiempo y a poner bonitas las gráficas que sirvieron para el entendimiento de las métricas.
+> **Beneficio:** ⏲️ Nos ayudó a ahorrarnos tiempo y a poner bonitas las gráficas que sirvieron para el entendimiento de las métricas.
 
 ---
 
@@ -43,7 +43,7 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 - 🟩 **Juan David Torres:** 334  
 - 🟨 **Angie Gutiérrez** 333  
 
-> 💭 **Justificación de la distribución:** Breve párrafo explicando por qué se asignaron esos puntos.  
+> 💭 **Justificación de la distribución:**
 El puntaje se asignó con base en la contribución individual, el cumplimiento de los plazos y la calidad de los entregables de cada miembro.
 Juan David creó el notebook, realizó el Entendimiento y preparación de los datos, intentó y finalizó el Bono.
 Angie creó y editó la wiki, realizó la Selección del modelo (Evaluación).
