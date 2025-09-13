@@ -1,4 +1,4 @@
-IV. Etapa 1. Construcción de modelos de analítica de textos
+# IV. Etapa 1. Construcción de modelos de analítica de textos
 
 
 ## Reuniones de equipo 🗓️
