@@ -14,11 +14,11 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 
 ## Retos y soluciones 🚧
 
-- **🔥 Reto 1:** Implementar una correcta partición de los datos.  
-  - 💡 **Solución planteada:** *Identificamos y comprendimos la razón de separar tres sets de datos*.
+- **🔥 Reto 1:** Comprender el problema sin tener los datos a mano.  
+  - 💡 **Solución planteada:** *Preguntar a profesores (negocio) respecto a lo que esperaban que lográramos*.
 
-- **⚡ Reto 2:** Describir otro reto, por ejemplo: *“El modelo no alcanzaba la precisión esperada”*.  
-  - 💡 **Solución planteada:** *Realizamos un análisis de características para seleccionar las variables más relevantes*.
+- **⚡ Reto 2:** Implementar una correcta partición de los datos.
+  - 💡 **Solución planteada:** *Identificamos y comprendimos la razón de separar tres sets de datos*.
 
 ---
 
