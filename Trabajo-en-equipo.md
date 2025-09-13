@@ -6,7 +6,7 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 
 | 👤 **Integrante**       | 🎯 **Rol(es)**                        | 📝 **Tareas realizadas**                                                                 | ⏱️ **Horas dedicadas** | 🤖 **Algoritmos implementados** |
 |--------------------------|--------------------------------------|------------------------------------------------------------------------------------------|------------------------|--------------------------------|
-| 🟦 Kalia Gonzalez | 🧭 Líder de negocio       | ✅ Organizar reuniones <br> ✅ Definir cronograma <br> ✅ Crear el Excel resultante <br> ✅ Crear y editar el vídeo      | ⏳ 14 Horas   | ⚙️ Árboles de Decisión              |
+| 🟦 Kalia Gonzalez | 🧭 Líder de negocio       | ✅ Organizar reuniones <br> ✅ Creación del Canvas <br> ✅ Crear el Excel resultante <br> ✅ Crear y editar el vídeo      | ⏳ 14 Horas   | ⚙️ Árboles de Decisión              |
 | 🟩 Juan David Torres | 📊 Líder del proyecto/ de datos                   | 🧹 Limpieza de datos <br> 🔗 Creación de pipelines <br> ✅ Subir la entrega del grupo <br> ➕ Chequeo del BONO        | ⏳ 18 Horas   | ⚙️ K-Vecinos                 |
 | 🟨 Angie Gutiérrez | 📈 Líder de analítica               | 🤖 Modelado predictivo <br> 🧪 Evaluación de modelos <br> ✅ Verificación de estándares 💾 Garantizar datos en Git     | ⏳ 16 Horas   | ⚙️ Support Vector Machine               |
 
@@ -46,8 +46,8 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 > 💭 **Justificación de la distribución:**
 El puntaje se asignó con base en la contribución individual, el cumplimiento de los plazos y la calidad de los entregables de cada miembro.
 - Juan David creó el notebook, realizó el Entendimiento y preparación de los datos, intentó y finalizó el Bono.
-- Angie creó y editó la wiki, realizó la Selección del modelo (Evaluación).
-- Kalia creó las diapositivas para el vídeo, realizó la Exportación de Resultados.
+- Angie creó y editó la wiki, investigó sobre un nuevo modelo no visto en clase y realizó la Selección del modelo (Evaluación).
+- Kalia creó las diapositivas para el vídeo, realizó el ML-Canvas, y la Exportación de Resultados.
 <br>
 Todos los miembros contribuyeron con su modelo en el notebook, participaron en el vídeo y cumplieron con los plazos/reuniones.
 
