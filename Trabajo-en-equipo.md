@@ -14,8 +14,8 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 
 ## Retos y soluciones 🚧
 
-- **🔥 Reto 1:** Describir el problema o dificultad encontrada, como un problema de integración de datos de distintas fuentes.  
-  - 💡 **Solución planteada:** *Creamos un script de Python para unificar los datos en un formato estándar*.
+- **🔥 Reto 1:** Implementar una correcta partición de los datos.  
+  - 💡 **Solución planteada:** *Identificamos y comprendimos la razón de separar tres sets de datos*.
 
 - **⚡ Reto 2:** Describir otro reto, por ejemplo: *“El modelo no alcanzaba la precisión esperada”*.  
   - 💡 **Solución planteada:** *Realizamos un análisis de características para seleccionar las variables más relevantes*.
@@ -32,6 +32,9 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 
 - 📈 Graficar elementos de apoyo visual.
 > **Beneficio:** ⏲️ Nos ayudó a ahorrarnos tiempo y a poner bonitas las gráficas que sirvieron para el entendimiento de las métricas.
+
+- ✍️ Formateo de la Wiki.
+> **Beneficio** 🎨 Nos ayudó a convertir el texto plano en tablas y establecer un diseño bonito a simple vista.
 
 ---
 
