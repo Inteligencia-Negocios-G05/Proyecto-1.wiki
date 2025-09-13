@@ -48,6 +48,7 @@ El puntaje se asignó con base en la contribución individual, el cumplimiento d
 - Juan David creó el notebook, realizó el Entendimiento y preparación de los datos, intentó y finalizó el Bono.
 - Angie creó y editó la wiki, realizó la Selección del modelo (Evaluación).
 - Kalia creó las diapositivas para el vídeo, realizó la Exportación de Resultados.
+<br>
 Todos los miembros contribuyeron con su modelo en el notebook, participaron en el vídeo y cumplieron con los plazos/reuniones.
 
 ---
