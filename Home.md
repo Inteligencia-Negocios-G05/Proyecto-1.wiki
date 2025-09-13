@@ -32,8 +32,7 @@ Las reuniones de equipo se plantearon de la siguiente manera:
 
 ---
 
-### 🏁 Reuniones de finalización
+### 🏁 Reunión de finalización
 - **Objetivo:** Consolidar el trabajo final, verificar la entrega y analizar puntos a mejorar.  
-- **Fechas:**
-  - **Viernes 12 de septiembre:** encuentro presencial.  
+- **Fecha:**
   - **Sábado 13 de septiembre (día de entrega):** encuentro virtual (Meet/Zoom) – 12:00 pm.  
