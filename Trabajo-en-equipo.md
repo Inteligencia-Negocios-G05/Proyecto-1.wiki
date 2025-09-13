@@ -6,9 +6,9 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 
 | 👤 **Integrante**       | 🎯 **Rol(es)**                        | 📝 **Tareas realizadas**                                                                 | ⏱️ **Horas dedicadas** | 🤖 **Algoritmos implementados** |
 |--------------------------|--------------------------------------|------------------------------------------------------------------------------------------|------------------------|--------------------------------|
-| 🟦 Kalia Gonzalez | 🧭 Líder de negocio       | ✅ Organizar reuniones <br> ✅ Definir cronograma <br> ✅ Subir la entrega del grupo       | ⏳ [Número de horas]   | ⚙️ Árboles de Decisión              |
-| 🟩 Juan David Torres | 📊 Líder del proyecto/ de datos                   | 🧹 Limpieza de datos <br> 🔗 Creación de pipelines <br> 💾 Garantizar datos en Git        | ⏳ [Número de horas]   | ⚙️ K-Vecinos                 |
-| 🟨 Angie Gutiérrez | 📈 Líder de analítica               | 🤖 Modelado predictivo <br> 🧪 Evaluación de modelos <br> ✅ Verificación de estándares   | ⏳ [Número de horas]   | ⚙️ Support Vector Machine               |
+| 🟦 Kalia Gonzalez | 🧭 Líder de negocio       | ✅ Organizar reuniones <br> ✅ Definir cronograma <br> ✅ Crear el Excel resultante ✅ Crear y editar el vídeo      | ⏳ 12 Horas   | ⚙️ Árboles de Decisión              |
+| 🟩 Juan David Torres | 📊 Líder del proyecto/ de datos                   | 🧹 Limpieza de datos <br> 🔗 Creación de pipelines <br> 💾 Garantizar datos en Git   <br> ✅ Subir la entrega del grupo          | ⏳ 16 Horas   | ⚙️ K-Vecinos                 |
+| 🟨 Angie Gutiérrez | 📈 Líder de analítica               | 🤖 Modelado predictivo <br> 🧪 Evaluación de modelos <br> ✅ Verificación de estándares   | ⏳ 14 Horas   | ⚙️ Support Vector Machine               |
 
 ---
 
@@ -28,7 +28,7 @@ En esta sección, se detalla la colaboración y la gestión del proyecto, destac
 > **Beneficio:** ⏳ Nos ayudó a optimizar el tiempo de redacción y a mejorar la claridad de los textos.
 
 - 👩‍💻 Investigar y entender el funcionamiento del modelo SVM (seleccionado).
-> **Beneficio:** 🤯 Nos ayudó a comprender qué hacía realmente el modelo y cómo afectaba el hiper parámetro C en su efectividad.
+> **Beneficio:** 🤯 Nos ayudó a comprender qué hacía realmente el modelo y cómo afectaba el hiperparámetro C en su efectividad.
 
 - 📈 Graficar elementos de apoyo visual.
 > **Beneficio:** ⏲️ Nos ayudó a ahorrarnos tiempo y a poner bonitas las gráficas que sirvieron para el entendimiento de las métricas.
