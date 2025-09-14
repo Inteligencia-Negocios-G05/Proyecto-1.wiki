@@ -1,2 +1,2 @@
 Acá se adjunta link del vídeo donde se explica nuestro proyecto, asimismo, los resultados obtenidos.
-[![Video:](https://uniandes-my.sharepoint.com/:v:/g/personal/k_gonzalezj_uniandes_edu_co/EdzW9j4YcqxHqb0gc_oI2ywBnwiS25N6fea3kHZAS5zIWQ?e=E0nShX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)]
+https://uniandes-my.sharepoint.com/:v:/g/personal/k_gonzalezj_uniandes_edu_co/EdzW9j4YcqxHqb0gc_oI2ywBnwiS25N6fea3kHZAS5zIWQ?e=E0nShX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D 
